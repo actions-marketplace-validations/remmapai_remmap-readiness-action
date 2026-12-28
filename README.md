@@ -1,3 +1,22 @@
+> [!IMPORTANT]
+> **This repository has been consolidated into the flagship RemMap CLI and GitHub Action: [remmapai/remmap](https://github.com/remmapai/remmap).** The readiness GitHub Action in this repository is no longer maintained. Please switch to the flagship project.
+>
+> **Install the CLI**
+> ```bash
+> pip install remmap
+> remmap site https://example.com
+> ```
+>
+> **Use the GitHub Action**
+> ```yaml
+> - uses: remmapai/remmap@v1
+>   with:
+>     subcommand: site
+>     target: https://example.com
+> ```
+>
+> This repository is archived and read-only.
+
 # RemMap Readiness Action
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
